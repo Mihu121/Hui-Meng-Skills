@@ -1,0 +1,8 @@
+[
+  {"query":"周五就考离散了。我只有两个晚上，每晚40分钟，想按课件抓重点，一边讲一边考我。","should_trigger":true},
+  {"query":"我带着昨天的复习卡回来了，栈的出栈顺序还是容易反。先重新考考我。","should_trigger":true},
+  {"query":"My final is tomorrow. Turn these two past papers into a 50-minute revision session.","should_trigger":true},
+  {"query":"我明天考试，只翻译这句英文通知，不要复习建议。","should_trigger":false},
+  {"query":"把这份期末复习笔记排成两栏，不动原文。","should_trigger":false},
+  {"query":"帮我解释一次栈的 push 和 pop 有什么区别。","should_trigger":false}
+]
