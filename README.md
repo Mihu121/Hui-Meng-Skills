@@ -1,5 +1,7 @@
 # Hui Meng-Skills
 
+我是 Hui Meng。这里收录我在学习中用到的练习方法。第一套围绕期末复习，重点是找出自己在哪一步卡住，再换一道题，试试能不能独立做对。
+
 ## 01 · 零基础期末突击导师
 
 **只剩 37 分钟，先练什么？** 把考试范围、手头的资料和实际能学的时间告诉导师。它会删掉来不及学的内容，用一道题找出你卡在哪一步，再换一道题检查你能否独立完成。
@@ -8,11 +10,11 @@
 
 ### 直接试一次
 
-在支持 Agent Skills 的工具中加载整个 `skills/exam-cram-tutor` 文件夹。在 Codex 项目里可将这个文件夹复制到 `.agents/skills/`，开启新会话后输入下面这段话。这个 Skill 无需外部脚本、数据库或单独的 API 密钥。
+将整个 `skills/exam-cram-tutor` 文件夹复制到项目的 `.agents/skills/` 目录，或放入所用工具指定的 Skill 目录。开启新会话后，试试下面这段话。
 
 > 用 $exam-cram-tutor 带我复习离散数学。还有 45 分钟，我没学过命题翻译，考卷是英文的。请用中文讲，保留英文关键词，每次只出一道题。
 
-没有安装环境时，可以将 [SKILL.md](skills/exam-cram-tutor/SKILL.md) 的正文和上面的需求一起发给 AI 体验核心流程。
+想先试一次？复制 [SKILL.md](skills/exam-cram-tutor/SKILL.md) 的正文，和上面的复习需求一起粘贴到对话框即可。
 
 ### 做错时会发生什么
 
@@ -50,4 +52,9 @@
 
 先在独立会话中运行[测试用例](evals/exam-cram-tutor.json)的 prompt，分别记录普通回答和启用 Skill 后的回答。评分时再看 assertions，逐项记录实际行为。更改规则后换一道同结构题重试。测试材料均为自拟，未包含私人学习资料。
 
-方法参考 [OpenAI Codex](https://github.com/openai/codex/blob/main/codex-rs/skills/src/assets/samples/skill-creator/SKILL.md)、[Anthropic Skills](https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md)、[Superpowers](https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md) 和 [Agent Skills 规范](https://github.com/agentskills/agentskills/blob/main/docs/specification.mdx)。
+<details>
+<summary>开发方法与格式参考</summary>
+
+方法参考 [技能目录与校验](https://github.com/openai/codex/blob/main/codex-rs/skills/src/assets/samples/skill-creator/SKILL.md)、[对照测试](https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md)、[测试驱动开发](https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md) 和 [文件格式规范](https://github.com/agentskills/agentskills/blob/main/docs/specification.mdx)。
+
+</details>
